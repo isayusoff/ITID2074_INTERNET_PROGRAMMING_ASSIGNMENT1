@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teluk Intan Tourism - About</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .history-content {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            margin: 20px 0;
+        }
+        .history-content img {
+            max-width: 45%;
+            border-radius: 10px;
+            height: auto;
+        }
+        .info-box {
+            background-color: #e3f2fd;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid #1a237e;
+            margin: 20px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid #bbdefb;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #1a237e;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f5f9ff;
+        }
+        @media (max-width: 768px) {
+            .history-content {
+                flex-direction: column;
+            }
+            .history-content img {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🏯 Teluk Intan Tourism</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Teluk Intan</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="food.html">Local Food</a></li>
+                    <li><a href="contact.html">Contact & Map</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>About Teluk Intan</h2>
+        <div class="history-content">
+            <img src="images/teluk-intan-town.jpg" alt="Teluk Intan Town View">
+            <div>
+                <p>Teluk Intan is the largest town in the Hilir Perak district and the third largest in the state of Perak, with an estimated population of 100,000.</p>
+                <p>Originally known as <strong>Teluk Mak Intan</strong> after a female Javanese trader, the town was renamed <strong>Teluk Anson</strong> during the British colonial era in honour of Sir Archibald Anson. In 1982, the Sultan of Perak bestowed its current name, <strong>Teluk Intan</strong>, which means "Diamond Bay".</p>
+                <p>The town is a fascinating mix of colonial-era buildings, traditional Chinese shophouses, and modern developments, reflecting its rich and diverse history.</p>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <h3>Quick Facts</h3>
+            <ul>
+                <li><strong>Location:</strong> Hilir Perak District, Perak, Malaysia</li>
+                <li><strong>Population:</strong> ~100,000</li>
+                <li><strong>Famous For:</strong> Leaning Tower of Teluk Intan, Perak River</li>
+                <li><strong>Main River:</strong> Perak River</li>
+            </ul>
+        </div>
+
+        <h3>Historical Timeline</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Year</th>
+                    <th>Event</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Early Days</td>
+                    <td>Known as Teluk Mak Intan, named after a Javanese trader</td>
+                </tr>
+                <tr>
+                    <td>British Era</td>
+                    <td>Renamed Teluk Anson to honour Sir Archibald Anson</td>
+                </tr>
+                <tr>
+                    <td>1982</td>
+                    <td>Renamed Teluk Intan (Diamond Bay) by the Sultan of Perak</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Teluk Intan Tourism. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

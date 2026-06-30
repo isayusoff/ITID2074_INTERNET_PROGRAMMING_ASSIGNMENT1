@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teluk Intan Tourism - Local Food</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .food-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 20px 0;
+        }
+        .food-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .food-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .food-card .content {
+            padding: 20px;
+        }
+        .food-card .content h3 {
+            margin-top: 0;
+            color: #1a237e;
+        }
+        .food-card .content .tag {
+            display: inline-block;
+            background-color: #ff9800;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 15px;
+            font-size: 0.8em;
+            margin-top: 10px;
+        }
+        .food-list {
+            background-color: #f5f9ff;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .food-list ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .food-list ul li {
+            padding: 8px 0;
+            border-bottom: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🏯 Teluk Intan Tourism</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Teluk Intan</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="food.html">Local Food</a></li>
+                    <li><a href="contact.html">Contact & Map</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Local Food & Delicacies</h2>
+        <p>Teluk Intan is a paradise for food lovers. Here are the must-try local dishes.</p>
+
+        <div class="food-grid">
+            <div class="food-card">
+                <img src="images/chee-cheong-fun.jpg" alt="Chee Cheong Fun">
+                <div class="content">
+                    <h3>🍜 Chee Cheong Fun</h3>
+                    <p>Thin rice noodle rolls filled with crunchy turnips and dried shrimp. Best enjoyed with pickled chillies.</p>
+                    <span class="tag">Must-Try</span>
+                </div>
+            </div>
+            <div class="food-card">
+                <img src="images/mee-rebus.jpg" alt="Mee Rebus">
+                <div class="content">
+                    <h3>🍲 Mee Rebus</h3>
+                    <p>A Malay noodle dish in a sweet and savoury potato-based gravy, popular at Mastan Ghani Restaurant.</p>
+                    <span class="tag">Local Favourite</span>
+                </div>
+            </div>
+            <div class="food-card">
+                <img src="images/udang-galah.jpg" alt="Udang Galah">
+                <div class="content">
+                    <h3>🦐 Udang Galah (Freshwater Prawns)</h3>
+                    <p>Teluk Intan is known for its giant freshwater prawns. Visit D'Tepian Sungai or Restoran Udang Galah for a feast.</p>
+                    <span class="tag">Specialty</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="food-list">
+            <h3>Where to Eat</h3>
+            <ul>
+                <li><strong>Sam Siew Yeh Chee Cheong Fun</strong> - Famous for Chee Cheong Fun (Non-Halal)</li>
+                <li><strong>Liew Kee (Ah Lek) Chee Cheong Fun</strong> - Pork-Free option</li>
+                <li><strong>Mastan Ghani Restaurant</strong> - Known for Mee Rebus</li>
+                <li><strong>D'Tepian Sungai Restaurant</strong> - Offers Udang Galah dishes</li>
+                <li><strong>Restoran Udang Galah</strong> - Specializes in freshwater prawns</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Teluk Intan Tourism. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

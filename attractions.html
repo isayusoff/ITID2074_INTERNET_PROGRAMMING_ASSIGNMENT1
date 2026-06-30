@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teluk Intan Tourism - Attractions</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .attraction-detail {
+            display: flex;
+            gap: 25px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            align-items: center;
+        }
+        .attraction-detail img {
+            max-width: 35%;
+            border-radius: 8px;
+            height: auto;
+        }
+        .attraction-detail .info {
+            flex: 1;
+        }
+        .attraction-detail .info h3 {
+            color: #1a237e;
+            margin-top: 0;
+        }
+        .attraction-detail .info ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .attraction-detail .info ul li {
+            padding: 5px 0;
+            border-bottom: 1px solid #eee;
+        }
+        @media (max-width: 768px) {
+            .attraction-detail {
+                flex-direction: column;
+            }
+            .attraction-detail img {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🏯 Teluk Intan Tourism</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Teluk Intan</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="food.html">Local Food</a></li>
+                    <li><a href="contact.html">Contact & Map</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Top Attractions in Teluk Intan</h2>
+        <p>Explore the must-see sights that make Teluk Intan a unique destination.</p>
+
+        <div class="attraction-detail">
+            <img src="images/leaning-tower-large.jpg" alt="Teluk Intan Leaning Tower">
+            <div class="info">
+                <h3>🏛️ Leaning Tower of Teluk Intan (Menara Condong)</h3>
+                <p>Built in 1885, this 25.5-metre pagoda-like structure is Teluk Intan's most iconic landmark. Initially a water tank, it began to tilt due to soft ground and now serves as a clock tower. Visitors can climb its 110 steps for a small fee of RM 2.</p>
+                <ul>
+                    <li><strong>Address:</strong> Jalan Bandar, Pekan Teluk Intan, 36000 Teluk Intan, Perak</li>
+                    <li><strong>Opening Hours:</strong> 8:00 AM - 5:00 PM daily</li>
+                    <li><strong>Entry Fee:</strong> RM 2 per person</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="attraction-detail">
+            <img src="images/river-cruise-large.jpg" alt="Teluk Intan River Cruise">
+            <div class="info">
+                <h3>🚤 Teluk Intan River Cruise</h3>
+                <p>Experience the beauty of the Perak River on a relaxing cruise. Visit Pulau Bangau, a bird sanctuary home to Grey Herons and Cattle Egrets, and enjoy the spectacle of fireflies at sunset.</p>
+                <ul>
+                    <li><strong>Package A (45 mins):</strong> RM 28 - Historical sites & Pulau Bangau</li>
+                    <li><strong>Package B (90 mins):</strong> RM 45 - Extended river tour to Pulau Bangau</li>
+                    <li><strong>Package C (45 mins):</strong> RM 30 - Firefly-spotting night tour</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="attraction-detail">
+            <img src="images/batu-bertenggek.jpg" alt="Batu Bertenggek War Memorial">
+            <div class="info">
+                <h3>🪦 Batu Bertenggek War Memorial</h3>
+                <p>A historical war memorial located in Teluk Intan, commemorating past events and adding to the town's rich historical tapestry.</p>
+                <ul>
+                    <li><strong>Nearby Attractions:</strong> Ladang MOCCIS</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Teluk Intan Tourism. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

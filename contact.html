@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teluk Intan Tourism - Contact & Map</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 20px 0;
+        }
+        .contact-info {
+            background-color: #e3f2fd;
+            padding: 25px;
+            border-radius: 10px;
+        }
+        .contact-info h3 {
+            color: #1a237e;
+        }
+        .contact-info p {
+            margin: 10px 0;
+        }
+        .map-container {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            height: 400px;
+        }
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        form {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-top: 20px;
+        }
+        form label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        form input, form textarea, form select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        form input[type="submit"] {
+            background-color: #1a237e;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-size: 1em;
+            width: auto;
+        }
+        form input[type="submit"]:hover {
+            background-color: #0d1445;
+        }
+        .error-message {
+            color: red;
+            font-size: 0.9em;
+            display: none;
+        }
+        input:invalid, textarea:invalid {
+            border-color: #ff5252;
+        }
+        input:valid, textarea:valid {
+            border-color: #4caf50;
+        }
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .map-container {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🏯 Teluk Intan Tourism</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Teluk Intan</a></li>
+                    <li><a href="attractions.html">Attractions</a></li>
+                    <li><a href="food.html">Local Food</a></li>
+                    <li><a href="contact.html">Contact & Map</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Contact Us & Location</h2>
+        <p>Plan your visit to Teluk Intan. Find us on the map below or send us a message.</p>
+
+        <div class="contact-grid">
+            <div>
+                <div class="contact-info">
+                    <h3>📍 Get in Touch</h3>
+                    <p><strong>Tourism Office:</strong><br>
+                    Jalan Bandar, Pekan Teluk Intan,<br>
+                    36000 Teluk Intan, Perak, Malaysia</p>
+                    <p><strong>Phone:</strong><br>
+                    <a href="tel:+6056212345">+60 5-621 2345</a></p>
+                    <p><strong>Email:</strong><br>
+                    <a href="mailto:info@telukintantourism.com">info@telukintantourism.com</a></p>
+                    <p><strong>Leaning Tower Hours:</strong><br>
+                    8:00 AM - 5:00 PM daily</p>
+                </div>
+
+                <h3 style="margin-top: 20px;">Send us a Message</h3>
+                <form action="#" method="post" onsubmit="return validateForm()">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required placeholder="Your full name">
+                    <span class="error-message" id="nameError">Please enter your name.</span>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="you@example.com">
+                    <span class="error-message" id="emailError">Please enter a valid email address.</span>
+
+                    <label for="subject">Inquiry Type:</label>
+                    <select id="subject" name="subject">
+                        <option value="general">General Inquiry</option>
+                        <option value="tour">Tour Information</option>
+                        <option value="feedback">Feedback</option>
+                    </select>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required placeholder="Your message..."></textarea>
+
+                    <input type="submit" value="Send Message">
+                </form>
+            </div>
+
+            <div>
+                <h3>🗺️ Find Us on Google Maps</h3>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31878.674541993106!2d101.0033709!3d4.026733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x303ca03816d7d9e5%3A0x9947cae160ed7d09!2sTeluk%20Intan%2C%20Perak%2C%20Malaysia!5e0!3m2!1sen!2smy!4v1719582771904!5m2!1sen!2smy" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <p style="margin-top: 10px; font-size: 0.9em; color: #555;">
+                    <strong>Coordinates:</strong> 4.0267° N, 101.0208° E. 
+                    <a href="https://goo.gl/maps/vvkSbDYsZiepw58KA" target="_blank" style="color: #1a237e;">Open in Google Maps</a>
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Teluk Intan Tourism. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function validateForm() {
+            let isValid = true;
+            const name = document.getElementById('name');
+            const nameError = document.getElementById('nameError');
+            if (name.value.trim() === '') {
+                nameError.style.display = 'block';
+                isValid = false;
+            } else {
+                nameError.style.display = 'none';
+            }
+
+            const email = document.getElementById('email');
+            const emailError = document.getElementById('emailError');
+            const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+            if (!email.value.match(emailPattern)) {
+                emailError.style.display = 'block';
+                isValid = false;
+            } else {
+                emailError.style.display = 'none';
+            }
+
+            if (!isValid) {
+                alert('Please fix the errors in the form before submitting.');
+            } else {
+                alert('Thank you for your message! We will get back to you soon.');
+                return false;
+            }
+            return false;
+        }
+    </script>
+</body>
+</html>
